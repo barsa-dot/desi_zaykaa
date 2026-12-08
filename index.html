@@ -6,11 +6,12 @@
     <title>Desi Zayka | Bengaluru kitchen</title>
     <link rel="stylesheet" href="style.css">
     <header>
-      <strong>Desi Zayka</strong>
+      <a class="brand" href="#home">Desi Zayka<small>VARTHUR · BENGALURU</small></a>
       <nav aria-label="Main">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#menu">Menu</a>
+        <a href="#plate">My plate</a>
         <a href="#contact">Order &amp; contact</a>
       </nav>
     </header>
@@ -18,10 +19,13 @@
       <section id="home">
         <div class="hero">
           <div class="intro">
-            <span class="tag">Varthur · Bengaluru</span>
-            <h1>Desi<br><em>Zayka</em></h1>
-            <p>Homestyle Indian meals &amp; traditional Odia specials.</p>
-            <a class="button" href="#menu">Browse the menu ↓</a>
+            <span class="eyebrow">Homestyle Indian kitchen</span>
+            <h1>Odisha, served<br><em>in Bengaluru.</em></h1>
+            <p>Start with the tang of achari paneer, tuck into rice and dalma, and save room for slow-baked poda pitha. Explore the dishes that bring a taste of Odisha to Varthur.</p>
+            <div class="actions">
+              <a class="button" href="#menu">Explore the menu ↗</a>
+              <a class="secondary" href="#plate">Build my plate →</a>
+            </div>
           </div>
           <figure>
             <img alt="Achari Paneer from Desi Zayka" src="images/achari-paneer.jpg">
@@ -35,7 +39,7 @@
           </div>
           <div class="cards">
             <article>
-              <img alt="Desi Odia Thali" src="images/desi-odia-thali.jpg">
+              <img alt="Desi Odia Thali" src="images/odia-thali.jpg">
               <div>
                 <small>Thali</small>
                 <h3>Desi Odia Thali</h3>
@@ -65,15 +69,28 @@
         </div>
       </section>
       <section id="about">
-        <h2>Our kitchen</h2>
-        <p>Desi Zayka cooks homestyle Indian meals in Varthur, Bengaluru. Build your lunch around phulka and curry, or choose a complete thali.</p>
-        <h3>A taste of Odisha</h3>
-        <p>In the Odia thali, dalma sits alongside rice, khatta and bhaja. For something sweet, explore the Odisha Special section for poda pitha, a slow-baked rice and lentil cake.</p>
-      </section>
+<div class="story">
+  <div class="story-photo"><img src="images/odia-thali.jpg" alt="Desi Odia Thali with rice and accompaniments"></div>
+  <div class="story-copy"><span class="eyebrow">Our kitchen · Varthur</span>
+    <h2>A meal from Odisha.</h2>
+    <p>Rice in the middle, dalma on the side, a little khatta and a serving of bhaja. Our Desi Odia Thali brings the parts of a homestyle Odia lunch together on one plate.</p>
+    <p>Here in Bengaluru, the menu also makes room for everyday favourites, from soft phulka and dal fry to tangy achari paneer.</p>
+    <a class="button" href="#menu">Explore the dishes →</a>
+  </div>
+</div>
+<div class="tasting"><div><h3>Explore our kitchen through three dishes</h3>
+<div class="dish-switch" aria-label="Choose a dish" role="group">
+<button type="button" data-story="pitha" aria-pressed="true">Poda pitha</button>
+<button type="button" data-story="paneer" aria-pressed="false">Achari paneer</button>
+<button type="button" data-story="paratha" aria-pressed="false">Aloo paratha</button></div></div>
+<div class="sweet-note" aria-live="polite"><img id="dish-image" src="images/poda-pitha.jpg" alt="Poda pitha">
+<div><h3 id="dish-title">Poda pitha</h3><p id="dish-note">A slow-baked rice and lentil cake from Odisha, served in portions of four.</p>
+<a id="dish-menu" href="#menu">Find this dish on the menu →</a></div></div></div>
+</section>
       <section id="menu">
         <div>
-          <span class="tag">44 dishes</span>
-          <h2>The menu</h2>
+          <span class="tag">Varthur kitchen · 44 dishes</span>
+          <h2>The menu</h2><p>Browse by category or search for a dish. Open a category to read what goes into each serving.</p>
           <label for="search">Find a dish</label>
           <input id="search" type="search" placeholder="Try paneer, thali or dalma">
           <p id="status" aria-live="polite"></p>
@@ -293,10 +310,28 @@
         </div>
       </section>
       <section id="contact">
-        <h2>Contact &amp; orders</h2>
-        <div>
-          <p>Enter your delivery address on your preferred platform to check availability, delivery time and the final price.</p>
-          <p>Order from Desi Zayka on <a href="https://www.swiggy.com/city/bangalore/desi-zayka-spring-bloom-apartment-whitefield-rest903014">Swiggy</a> or <a href="https://www.zomato.com/bangalore/desi-zayka-varthur-main-road-whitefield-bangalore">Zomato</a>. For enquiries, <a href="https://wa.me/919187130474">message the kitchen on WhatsApp</a>.</p>
+<div class="order-layout"><div class="order-intro"><span class="eyebrow">Varthur · Bengaluru</span><h2>Order from<br>the kitchen.</h2><p>Enter your address on a delivery platform for today's availability, delivery estimate and checkout price.</p><img src="images/aloo-paratha.jpg" alt="Aloo parathas from Desi Zayka"></div>
+<div class="channels"><h3>Choose a delivery platform</h3><a href="https://www.swiggy.com/city/bangalore/desi-zayka-spring-bloom-apartment-whitefield-rest903014"><span>Order on Swiggy</span><b aria-hidden="true">↗</b></a><a href="https://www.zomato.com/bangalore/desi-zayka-varthur-main-road-whitefield-bangalore"><span>Order on Zomato</span><b aria-hidden="true">↗</b></a>
+<h3>Ask the kitchen</h3>
+<label for="enquiry-topic">What would you like to ask?</label>
+<select id="enquiry-topic"><option>Dish availability</option><option>Group meal</option><option>Delivery enquiry</option></select>
+<label for="enquiry-message">Your message</label>
+<textarea id="enquiry-message" rows="4">Hello Desi Zayka! Could you tell me which dishes are available today?</textarea>
+<a id="contact-wa" href="https://wa.me/919187130474">Continue in WhatsApp ↗</a>
+<small>You can review and send your message in WhatsApp.</small></div></div>
+</section>
+      <section id="plate">
+        <span class="eyebrow">Meal planner</span>
+        <h2>Build your plate</h2>
+        <p>Choose dishes from the menu to see their combined price. Ask the kitchen about availability on WhatsApp.</p>
+        <div class="planner">
+          <div id="choices"></div>
+          <aside>
+            <img class="plate-photo" src="images/achari-paneer.jpg" alt="Achari paneer from the kitchen"><h3>Your selection</h3>
+            <ul id="selection"></ul>
+            <p>Menu subtotal <strong id="total">₹0</strong></p>
+            <a class="button" id="enquire" href="https://wa.me/919187130474">Ask the kitchen ↗</a>
+          </aside>
         </div>
       </section>
     </main>
